@@ -2,7 +2,7 @@
 
 A [Foundry VTT](https://foundryvtt.com/) module that offers a manual popcorn initiative for the [Call of Cthulhu 7th Edition system](https://github.com/Miskatonic-Investigative-Society/CoC7-FoundryVTT).
 
-The idea is inspired by [Lancer Initiative](https://codeberg.org/Bolts/lancer-initiative) by Bolts. No code was copied.
+The module is inspired by [Lancer Initiative](https://codeberg.org/Bolts/lancer-initiative) by Bolts. No code was copied.
 
 **Features**
 - Players take and end the turn of their own characters. The GM can do so for anyone.
