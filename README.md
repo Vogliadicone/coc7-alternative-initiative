@@ -1,9 +1,15 @@
 # CoC7 Alternative Initiative
 
-A [Foundry VTT](https://foundryvtt.com/) module that offers alternative initiave solutions for the [Call of Cthulhu 7th Edition system](https://github.com/Miskatonic-Investigative-Society/CoC7-FoundryVTT).
+A [Foundry VTT](https://foundryvtt.com/) module that offers a manual popcorn initiative for the [Call of Cthulhu 7th Edition system](https://github.com/Miskatonic-Investigative-Society/CoC7-FoundryVTT).
+
+The idea is inspired by [Lancer Initiative](https://codeberg.org/Bolts/lancer-initiative) by Bolts. No code was copied.
 
 **Features**
-- tbd
+- Players take and end the turn of their own characters. The GM can do so for anyone.
+- Combatants who have acted are greyed out and move down.
+- The next round starts once everyone who is not defeated has acted (optional).
+- GM options: the acting combatant chooses the next one (optionally only from the same side), the last actor opens the next round, and panning to the acting token.
+- Configurable colors for player characters, friendly, neutral and hostile actors.
 
 ## Usage
 
