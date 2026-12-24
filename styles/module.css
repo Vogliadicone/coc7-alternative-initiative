@@ -1,0 +1,73 @@
+.combat-tracker li.cai-pc { --cai-color: var(--cai-pc, #3b82f6); }
+.combat-tracker li.cai-friendly { --cai-color: var(--cai-friendly, #22a06b); }
+.combat-tracker li.cai-neutral { --cai-color: var(--cai-neutral, #c9a227); }
+.combat-tracker li.cai-hostile { --cai-color: var(--cai-hostile, #c0392b); }
+
+
+/* Cards in the style of CoC7 Compact Chat Cards */
+.combat-tracker li.combatant.cai-row {
+  flex-wrap: wrap;
+  margin: 0 6px 5px;
+  padding: 4px 8px 0;
+  column-gap: 8px;
+  overflow: hidden;
+  color: #fff;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.8);
+  background: var(--cai-color);
+  border: 1px solid rgba(0, 0, 0, 0.45);
+  border-radius: 8px;
+}
+.combat-tracker li.combatant.cai-row.cai-light { color: #111; text-shadow: none; }
+.combat-tracker li.cai-row > * { margin-bottom: 4px; }
+.combat-tracker li.cai-row .token-image {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.6);
+  background: rgba(0, 0, 0, 0.25);
+  object-fit: cover;
+}
+.combat-tracker li.cai-row .token-name .name,
+.combat-tracker li.cai-row .combatant-control,
+.combat-tracker li.cai-row .token-initiative,
+.combat-tracker li.cai-row .token-resource { color: inherit; }
+.combat-tracker li.cai-row .token-name .name { font-weight: 800; }
+.cai-player { display: block; font-size: 0.75em; line-height: 1.15; opacity: 0.9; }
+
+.combat-tracker li.combatant.cai-active {
+  border: 2px solid #fff;
+  box-shadow: 0 0 8px 2px var(--cai-color);
+}
+.combat-tracker li.combatant.cai-acted { filter: grayscale(1); opacity: 0.55; }
+
+/* Button strip: the light "card body" below the colored header */
+.combat-tracker li.cai-row > .cai-actions {
+  display: flex;
+  flex: 0 0 calc(100% + 16px);
+  gap: 4px;
+  margin: 0 -8px;
+  padding: 4px;
+  background: #e9e7df;
+  text-shadow: none;
+}
+.cai-actions .cai-button {
+  flex: 1 1 0;
+  height: 26px;
+  min-height: 26px;
+  gap: 6px;
+  color: #191813;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  border-radius: 4px;
+}
+.cai-actions .cai-button.cai-side { flex: 0 0 30%; }
+.cai-actions .cai-button.cai-go { background: #2e7d32; color: #fff; font-weight: 700; }
+.cai-actions .cai-button i { margin: 0; color: inherit; }
+
+.cai-status { flex: 0 0 auto; margin: 0 6px 5px; text-align: center; font-weight: 700; }
+.cai-reset { flex: 0 0 auto; margin: 0 6px 5px; }
+
+/* Turn arrows make no sense without a fixed order */
+.cai-running [data-action="nextTurn"],
+.cai-running [data-action="previousTurn"] { display: none; }

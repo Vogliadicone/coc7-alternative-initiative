@@ -1,0 +1,19 @@
+{
+  "id": "coc7-alternative-initiative",
+  "title": "CoC7 Alternative Initiative",
+  "description": "Manual popcorn initiative for Call of Cthulhu 7th Edition.",
+  "version": "0.3.0",
+  "authors": [{ "name": "Vogliadicone" }],
+  "compatibility": { "minimum": "14", "verified": "14.371", "maximum": "14" },
+  "relationships": {
+    "systems": [{ "id": "CoC7", "type": "system", "compatibility": { "minimum": "9.2" } }]
+  },
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/module.css"],
+  "socket": true,
+  "url": "https://github.com/Vogliadicone/coc7-alternative-initiative",
+  "manifest": "https://github.com/Vogliadicone/coc7-alternative-initiative/releases/latest/download/module.json",
+  "download": "https://github.com/Vogliadicone/coc7-alternative-initiative/releases/download/v0.3.0/module.zip",
+  "license": "LICENSE",
+  "readme": "README.md"
+}
